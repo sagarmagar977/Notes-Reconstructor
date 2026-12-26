@@ -1,0 +1,1 @@
+"""Temporal and conceptual alignment."""

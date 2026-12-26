@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:04,200
+Today we will introduce the idea of a derivative.
+
+2
+00:00:04,200 --> 00:00:09,500
+It describes the instantaneous rate of change.

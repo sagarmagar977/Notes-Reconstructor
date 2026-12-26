@@ -1,0 +1,6 @@
+{
+  "segments": [
+    {"segment_id": "segment_0001", "start": 0.0, "end": 4.2, "text": "Today we will introduce the idea of a derivative."},
+    {"segment_id": "segment_0002", "start": 4.2, "end": 9.5, "text": "It describes the instantaneous rate of change."}
+  ]
+}
